@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.log
+*.svg
+*.tar.bz2
+*.onnx
+model/
+test.py
