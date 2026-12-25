@@ -9,4 +9,5 @@ rm -rf "$DATA/app"
 
 read -rp "Delete the downloaded models too? [y/n] " answer
 [ "$answer" != "y" ] || rm -rf "$DATA"
+rm -f "$HOME/.local/bin/dictate" "$HOME/.local/share/applications/dictate.desktop"
 echo "Successfully Uninstalled."
