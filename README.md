@@ -7,7 +7,7 @@ Type or give commands to execute with your voice.
 - Audio stays on the computer
 
 ## Features
-- Uses Parakreet v2 0.6b model to convert voice to text
+- Uses NVIDIA Parakeet v2 0.6b (Speech-to-text model) with Sherpa-ONNX
 - Autostarts on Login
 - Topbar mic icon with the options: Dictation, Command, Quit
 - Use GUI or Shortcut key(Super+D) to activate dictation mode.
@@ -28,20 +28,27 @@ Type or give commands to execute with your voice.
 
 ## Setup
 
-### Install
-```bash
-git clone https://github.com/shashankguptadev/dictate.git
-cd dictate
-./install.sh
-```
+### Install / Uninstall
+- #### Using **install.sh**
+    ```bash
+    git clone https://github.com/shashankguptadev/dictate.git
+    cd dictate
+    ./install.sh
+    ```
+    **Uninstall**: `./uninstall.sh`
+
+- #### Using **.deb**
+    Download .deb file from the release page, then:
+    ```bash
+    sudo apt install ./dictate_1.0.3_amd64.deb
+    dictate-setup
+    dictate
+    ```
+    **Uninstall**: `dictate-setup --remove`, then `sudo apt remove dictate`.
+
 The first install downloads the speech model.
-When installed, Log out, then back in.
+Open Dictate from the app menu. It also starts at every login.
 
-
-### Uninstall
-```bash
-./uninstall.sh
-```
 If you let Dictate take over Super+D, restore "show desktop" in Settings.
 
 ## Troubleshooting
